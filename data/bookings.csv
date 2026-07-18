@@ -1,0 +1,2 @@
+id,guestName,guestPhone,guestEmail,guestIdProof,roomNumber,checkIn,checkOut,nights,nightlyRate,baseAmount,discount,tax,total,status,paymentMethod,paymentStatus
+1001,Pooja,8123456789,guest1@gmail.com,123234345,402,2026-07-20,2026-07-25,5,7000.00,35000.00,0.00,3500.00,38500.00,RESERVED,UPI,PAID
